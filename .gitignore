@@ -1,0 +1,8 @@
+/.idea
+/fluffos
+/build
+/lib/log
+/lib/secure/log
+/lib/secure/save
+/lib/save/*.o
+/lib/daemon/tmp

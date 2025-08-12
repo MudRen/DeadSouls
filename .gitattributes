@@ -1,0 +1,28 @@
+# 默认规则：文本文件默认使用LF换行符
+* text=auto eol=lf
+
+# 强制Windows批处理文件使用CRLF（关键配置，避免脚本执行错误）
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# 其他Windows专用文本文件可按需添加
+*.ini text eol=crlf
+
+# 跨平台脚本统一使用LF
+*.ps1 text eol=lf
+*.py text eol=lf
+*.sh text eol=lf
+
+# 二进制文件不进行换行符转换
+*.exe binary
+*.dll binary
+*.zip binary
+*.png binary
+*.jpg binary
+
+# 文档和标记语言文件
+*.txt text eol=crlf
+*.md text eol=lf
+*.html text eol=lf
+*.css text eol=lf
+*.js text eol=lf
